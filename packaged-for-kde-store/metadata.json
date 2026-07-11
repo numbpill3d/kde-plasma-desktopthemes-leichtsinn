@@ -1,0 +1,11 @@
+{
+  "name": "Leichtsinn",
+  "license": "GPL-3.0-or-later",
+  "version": "1.0",
+  "author": "deadgirl",
+  "description": "Leichtsinn theme for KDE Plasma",
+  "website": "",
+  "source": "",
+  "type": "plasma-theme",
+  "kde-store-category": "124"
+}
